@@ -18,6 +18,8 @@ const projectSchema = z.object({
   stack: z.array(z.string().min(1)).min(1),
   cover: z.string().startsWith("/"),
   coverAlt: z.string().optional(),
+  coverWidth: z.number().int().positive().default(1536),
+  coverHeight: z.number().int().positive().default(1024),
   featured: z.boolean().default(false),
   order: z.number().int().nonnegative().default(99),
   assetsPending: z.boolean().default(false),

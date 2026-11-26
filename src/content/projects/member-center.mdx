@@ -12,14 +12,15 @@ stack:
   - Ant Design Pro
   - Vite
   - TypeScript
-cover: /projects/member-center/cover.webp
-coverAlt: 东百会员中心多端封面占位
+cover: /projects/member-center/cover-collage.webp
+coverAlt: 东百会员中心多端组合封面
+coverWidth: 1536
+coverHeight: 1024
 featured: true
 order: 2
-assetsPending: true
 ---
 
-> **截图待补**：当前封面与正文图片为占位，后续替换为真实截图。以下内容基于东百集团项目经历整理。
+> **截图已补充**：顾客端小程序、商户端小程序与会员中心管理后台。以下内容基于东百集团项目经历整理。
 
 ## 背景
 
@@ -57,15 +58,30 @@ assetsPending: true
 - 后台与 H5 复用 React 技术栈和请求层；小程序按宿主能力选择原生方案。
 - 不同端共用同一套会员数据契约，减少重复实现。
 
-<ScreenshotPlaceholder
-  label="会员中心小程序"
-  aspect="phone"
-  caption="待补充：顾客端会员首页、权益或积分页面。"
+<Screenshot
+  src="/projects/member-center/member-mini-program.jpg"
+  alt="东百会员中心小程序"
+  caption="顾客端：会员等级、权益入口、积分与优惠券。"
+  variant="phone"
+  width={1170}
+  height={2532}
 />
 
-<ScreenshotPlaceholder
-  label="会员中心管理系统"
-  caption="待补充：会员规则配置或会员数据列表。"
+<Screenshot
+  src="/projects/member-center/merchant-mini-program.jpg"
+  alt="会员中心商户端小程序"
+  caption="商户端：订单、核销、收银与券/积分操作。"
+  variant="phone"
+  width={1170}
+  height={2532}
+/>
+
+<Screenshot
+  src="/projects/member-center/cover.png"
+  alt="会员中心管理后台"
+  caption="管理后台：订单、会员与销售数据。"
+  width={1468}
+  height={866}
 />
 
 ## 复盘

@@ -1,6 +1,6 @@
 ---
-title: 数百平台数据看板重构
-summary: 借助 AI 辅助把旧 Umi 3 + dva 看板整体迁移到 Umi Max + React 18 + AntD 5，覆盖 12 个模块、约 80 个页面。
+title: 数百平台数据看板
+summary: Umi Max + React 18 + AntD 5。
 period: 2022.07 — 至今
 role: 前端开发工程师
 stack:
@@ -9,14 +9,15 @@ stack:
   - Ant Design 5
   - Pro Components
   - TypeScript
-cover: /projects/shubai-platform/cover.webp
-coverAlt: 数百平台数据看板封面占位
+cover: /projects/shubai-platform/cover-collage.webp
+coverAlt: 数百平台数据看板组合封面
+coverWidth: 1536
+coverHeight: 1024
 featured: true
 order: 1
-assetsPending: true
 ---
 
-> **截图待补**：当前封面与正文图片为占位，后续替换为真实截图。以下内容基于东百集团项目经历整理。
+> **截图已补充**：工作台、品类销售分析与会员运营看板均来自实际项目界面。以下内容基于东百集团项目经历整理。
 
 ## 背景
 
@@ -51,9 +52,21 @@ assetsPending: true
 - 经营看板、销售分析、会员分析、线上商城、业务报表、财务预警、绩效、导购等模块统一到同一套技术栈。
 - 新模块可以沿用统一的表格、图表、导出和请求方案。
 
-<ScreenshotPlaceholder label="经营看板总览" caption="待补充：经营核心指标、趋势图与模块入口。" />
+<Screenshot
+  src="/projects/shubai-platform/sales-analysis.png"
+  alt="品类销售分析"
+  caption="品类销售分析：按品类对比本期与同期销售金额、同比。"
+  width={1525}
+  height={866}
+/>
 
-<ScreenshotPlaceholder label="销售 / 会员分析" caption="待补充：销售分析或会员分析的筛选、图表与明细表。" />
+<Screenshot
+  src="/projects/shubai-platform/member-dashboard.png"
+  alt="会员运营看板"
+  caption="会员运营看板：会员数量、消费分布与 TOP 品类。"
+  width={1525}
+  height={866}
+/>
 
 ## 复盘
 

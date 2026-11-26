@@ -22,8 +22,8 @@ export function ProjectCard({
           <Image
             src={project.cover}
             alt={project.coverAlt ?? project.title}
-            width={1536}
-            height={1024}
+            width={project.coverWidth}
+            height={project.coverHeight}
             priority={priority}
             sizes="(max-width: 640px) 100vw, 55vw"
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"

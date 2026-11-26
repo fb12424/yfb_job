@@ -7,6 +7,7 @@ type ScreenshotProps = {
   width?: number;
   height?: number;
   priority?: boolean;
+  variant?: "wide" | "phone";
 };
 
 export function Screenshot({
@@ -16,16 +17,29 @@ export function Screenshot({
   width = 1536,
   height = 1024,
   priority = false,
+  variant = "wide",
 }: ScreenshotProps) {
+  const isPhone = variant === "phone";
+
   return (
     <figure className="not-prose my-10 sm:my-12">
-      <div className="overflow-hidden rounded-xl border border-line bg-card">
+      <div
+        className={
+          isPhone
+            ? "mx-auto max-w-sm overflow-hidden rounded-xl border border-line bg-card"
+            : "overflow-hidden rounded-xl border border-line bg-card"
+        }
+      >
         <Image
           src={src}
           alt={alt}
           width={width}
           height={height}
-          sizes="(max-width: 768px) 100vw, 720px"
+          sizes={
+            isPhone
+              ? "(max-width: 640px) 100vw, 384px"
+              : "(max-width: 768px) 100vw, 720px"
+          }
           priority={priority}
           className="h-auto w-full"
         />

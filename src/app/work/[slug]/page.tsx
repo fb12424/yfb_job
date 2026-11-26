@@ -106,8 +106,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <Image
             src={project.cover}
             alt={project.coverAlt ?? project.title}
-            width={1536}
-            height={1024}
+            width={project.coverWidth}
+            height={project.coverHeight}
             priority
             sizes="(max-width: 1024px) 100vw, 1024px"
             className="h-auto w-full"

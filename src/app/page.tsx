@@ -1,22 +1,13 @@
 import Link from "next/link";
 import { ProjectCard } from "@/components/project-card";
 import { getAllProjects } from "@/lib/content";
-import { siteConfig } from "@/lib/site";
-
-const facts = [
-  { label: "方向", value: "B 端系统 · 会员/酒店/数据看板" },
-  { label: "关注", value: "工程化 · 数据可视化 · 多端体验" },
-  { label: "状态", value: "开放新机会" },
-];
 
 export default function HomePage() {
-  const featured = getAllProjects()
-    .filter((project) => project.featured)
-    .slice(0, 3);
+  const projects = getAllProjects();
 
   return (
     <>
-      <section className="border-b border-line">
+      {/* <section className="border-b border-line">
         <div className="mx-auto w-full max-w-6xl px-5 pb-16 pt-20 sm:px-8 sm:pb-24 sm:pt-28">
           <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.28em] text-muted">
             <span className="h-px w-8 bg-accent" />
@@ -49,9 +40,9 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
-      </section>
+      </section> */}
 
-      <section className="border-b border-line">
+      {/* <section className="border-b border-line">
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-px bg-line sm:grid-cols-3">
           {facts.map((fact) => (
             <div key={fact.label} className="bg-paper px-5 py-6 sm:px-8">
@@ -62,29 +53,34 @@ export default function HomePage() {
             </div>
           ))}
         </div>
-      </section>
+      </section> */}
 
       <section className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 sm:py-24">
         <div className="flex items-end justify-between gap-6 border-b border-line pb-6">
           <div>
             <p className="font-mono text-[11px] uppercase tracking-[0.28em] text-muted">
-              01 / Selected work
+              01 / All work
             </p>
             <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
-              精选项目
+              全部项目
             </h2>
           </div>
           <Link
             href="/work"
             className="shrink-0 text-sm text-muted transition-colors hover:text-ink"
           >
-            全部作品 →
+            作品索引 →
           </Link>
         </div>
 
         <div>
-          {featured.map((project, index) => (
-            <ProjectCard key={project.slug} project={project} index={index} />
+          {projects.map((project, index) => (
+            <ProjectCard
+              key={project.slug}
+              project={project}
+              index={index}
+              priority={index === 0}
+            />
           ))}
         </div>
       </section>
