@@ -20,7 +20,7 @@ const projectSchema = z.object({
   coverAlt: z.string().optional(),
   featured: z.boolean().default(false),
   order: z.number().int().nonnegative().default(99),
-  sample: z.boolean().default(false),
+  assetsPending: z.boolean().default(false),
   links: z.array(linkSchema).default([]),
 });
 

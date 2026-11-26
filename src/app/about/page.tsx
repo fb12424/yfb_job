@@ -10,9 +10,10 @@ export const metadata: Metadata = {
 const focus = [
   "B 端后台",
   "微信小程序",
-  "React / TypeScript",
+  "React / Vue 3",
+  "TypeScript",
+  "数据可视化",
   "工程化与性能",
-  "交互细节",
 ];
 
 export default function AboutPage() {
@@ -35,7 +36,7 @@ export default function AboutPage() {
           <h2 className="text-lg font-semibold tracking-tight">简介</h2>
           <div className="mt-4 space-y-4 text-sm leading-8 text-muted sm:text-base">
             <p>
-              我是 {siteConfig.name}，一名前端工程师。主要做 B 端后台和微信小程序，喜欢把复杂的业务流程拆成清晰、可操作的界面。
+              我是 {siteConfig.name}，一名前端工程师，9 年经验。2022 年加入福建东百集团，负责集团商城、会员中心、酒店小程序、绩效系统与数据看板等产品的前端开发与重构。
             </p>
             <p>
               相比堆叠技术名词，我更在意方案能不能被团队长期维护：边界是否清楚、失败时是否好排查、下一次需求来的时候需不需要推倒重来。

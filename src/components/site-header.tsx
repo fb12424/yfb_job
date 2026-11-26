@@ -8,7 +8,7 @@ export function SiteHeader() {
         <Link href="/" className="flex items-center gap-3" aria-label="返回首页">
           <span className="h-2.5 w-2.5 rounded-full bg-accent" />
           <span className="font-mono text-xs font-semibold uppercase tracking-[0.24em]">
-            {siteConfig.name}
+            {siteConfig.mark}
           </span>
         </Link>
 

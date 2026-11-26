@@ -63,9 +63,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <span>{project.period}</span>
           <span className="h-px w-5 bg-line" />
           <span>{project.role}</span>
-          {project.sample ? (
-            <span className="rounded-full bg-accent/10 px-2.5 py-0.5 text-[10px] tracking-normal text-accent">
-              示例内容
+          {project.assetsPending ? (
+            <span className="rounded-full bg-amber-100 px-2.5 py-0.5 text-[10px] tracking-normal text-amber-800">
+              截图待补
             </span>
           ) : null}
         </div>

@@ -4,8 +4,8 @@ import { getAllProjects } from "@/lib/content";
 import { siteConfig } from "@/lib/site";
 
 const facts = [
-  { label: "方向", value: "B 端系统 · 微信小程序" },
-  { label: "关注", value: "工程化 · 交互细节 · 性能" },
+  { label: "方向", value: "B 端系统 · 会员/酒店/数据看板" },
+  { label: "关注", value: "工程化 · 数据可视化 · 多端体验" },
   { label: "状态", value: "开放新机会" },
 ];
 
